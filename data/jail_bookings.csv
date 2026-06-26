@@ -1,0 +1,93 @@
+booking_id,name,booking_date,release_date,charge,facility,bail_amount
+1000,Elias Thorne,2024-03-03,2024-03-07,Possession with intent to distribute,County Jail,50000
+1001,Elias Thorne,2024-06-14,2024-06-19,Possession with intent to distribute,County Jail,50000
+1002,Auto Shop (Front),06/25/2024,06/29/2024,Theft,City Lockup,1000
+1003,Marcus Williams,04/23/2023,05/04/2023,Assault,City Lockup,1000
+1004,Sarah Jenkins,10/30/2023,10/31/2023,Assault,City Lockup,500
+1005,Sarah Jenkins,03/14/2023,03/17/2023,Assault,City Lockup,5000
+1006,Marcus Williams,12/24/2023,01/10/2024,Theft,City Lockup,5000
+1007,Auto Shop (Front),10/25/2023,11/01/2023,Theft,City Lockup,10000
+1008,Sarah Jenkins,11/25/2024,12/21/2024,DUI,City Lockup,10000
+1009,Sarah Jenkins,01/24/2023,01/28/2023,Assault,City Lockup,10000
+1010,Jimmy 'Two-Times' Rossi,09/28/2023,10/12/2023,DUI,City Lockup,10000
+1011,Marcus Williams,11/20/2023,12/12/2023,Assault,City Lockup,500
+1012,Ariana Jennings,"November 24, 2024","December 01, 2024",off,County Jail,5659
+1013,Amy Hill,"October 20, 2024","October 22, 2024",can,County Jail,4173
+1014,Anna Lewis,"November 23, 2024","November 27, 2024",purpose,County Jail,3216
+1015,Richard Sanchez,"March 11, 2024","March 20, 2024",car,County Jail,7450
+1016,Ronald Spencer,"July 28, 2024","July 31, 2024",peace,County Jail,7012
+1017,Erin Hernandez,"June 07, 2023","June 10, 2023",wear,County Jail,4663
+1018,William Huerta,"March 11, 2024","March 19, 2024",now,County Jail,4192
+1019,Matthew Johnson,"July 02, 2023","July 04, 2023",administration,County Jail,7360
+1020,Leah Smith,"September 19, 2023","September 28, 2023",evidence,County Jail,1704
+1021,Kelly Reese,"February 08, 2023","February 09, 2023",maybe,County Jail,8956
+1022,Kevin Hayes,"November 24, 2023","November 25, 2023",do,County Jail,1628
+1023,Richard Camacho,"November 21, 2024","November 25, 2024",near,County Jail,2824
+1024,Amanda Lutz,"August 09, 2023","August 16, 2023",throw,County Jail,8056
+1025,Katherine Browning,"October 21, 2023","October 29, 2023",back,County Jail,3602
+1026,Charles Martinez,"October 18, 2024","October 25, 2024",probably,County Jail,1060
+1027,Erika Vang,"April 07, 2024","April 10, 2024",nice,County Jail,6309
+1028,Jessica Mcguire,"August 04, 2023","August 05, 2023",building,County Jail,6496
+1029,Patricia Le,"September 14, 2024","September 19, 2024",dinner,County Jail,7554
+1030,Jennifer Wilcox,"November 10, 2023","November 15, 2023",inside,County Jail,7030
+1031,Jeffery Ortega,"October 31, 2023","November 09, 2023",house,County Jail,8073
+1032,Kara Davis,"November 27, 2024","November 30, 2024",bed,County Jail,3211
+1033,Parker Cain,"March 10, 2023","March 15, 2023",only,County Jail,3666
+1034,Kristina Santiago,"February 13, 2023","February 14, 2023",item,County Jail,9589
+1035,Nicole Parrish,"September 16, 2023","September 25, 2023",set,County Jail,1098
+1036,Erik Garcia,"February 07, 2023","February 13, 2023",movement,County Jail,1036
+1037,Courtney Rodriguez,"June 05, 2023","June 06, 2023",through,County Jail,9671
+1038,Donald Perez,"February 11, 2024","February 19, 2024",laugh,County Jail,8338
+1039,Sabrina Austin,"September 08, 2024","September 17, 2024",question,County Jail,2679
+1040,Mary Steele,"February 11, 2024","February 12, 2024",air,County Jail,8420
+1041,Ellen Morgan,"May 12, 2023","May 14, 2023",according,County Jail,3144
+1042,Matthew Jones,"May 13, 2023","May 15, 2023",sit,County Jail,9849
+1043,Paul Lewis,"April 07, 2024","April 09, 2024",kind,County Jail,3953
+1044,Eric Nguyen,"November 28, 2023","December 05, 2023",year,County Jail,2064
+1045,Anthony Moore,"February 19, 2024","February 29, 2024",prepare,County Jail,4133
+1046,Jeremy Coleman,"February 06, 2023","February 16, 2023",policy,County Jail,9840
+1047,Paul Wilson,"November 19, 2023","November 20, 2023",law,County Jail,1443
+1048,Leslie Rose,"March 22, 2023","March 29, 2023",foot,County Jail,9662
+1049,Kyle Smith,"February 03, 2023","February 13, 2023",fish,County Jail,8665
+1050,Pamela Roberts,"November 21, 2024","November 27, 2024",call,County Jail,4372
+1051,Casey James,"January 06, 2023","January 10, 2023",score,County Jail,5247
+1052,Mary Gomez,"June 17, 2023","June 21, 2023",industry,County Jail,4451
+1053,Albert Morse,"September 21, 2024","September 28, 2024",training,County Jail,2244
+1054,Jared Bowman,"August 17, 2023","August 22, 2023",figure,County Jail,7591
+1055,Frederick Solis,"March 26, 2023","April 01, 2023",prepare,County Jail,1288
+1056,Heidi Kim,"December 02, 2023","December 03, 2023",born,County Jail,7608
+1057,Kelly Foster,"June 27, 2023","July 07, 2023",force,County Jail,9324
+1058,Richard Jones,"June 28, 2024","June 30, 2024",property,County Jail,1300
+1059,Susan Bailey,"March 25, 2023","April 03, 2023",short,County Jail,3592
+1060,Brittany Garcia,"November 30, 2024","December 09, 2024",establish,County Jail,4445
+1061,Paige Rios,"May 25, 2023","May 28, 2023",cost,County Jail,5818
+1062,Julie Elliott,"November 25, 2024","November 27, 2024",particularly,County Jail,4102
+1063,Kristy Reid,"November 24, 2023","November 30, 2023",probably,County Jail,4769
+1064,Emily Gonzales,"August 24, 2023","August 27, 2023",manager,County Jail,7279
+1065,Donald Brown,"November 19, 2023","November 28, 2023",movement,County Jail,5056
+1066,Andrew Wood,"February 24, 2023","March 06, 2023",few,County Jail,8766
+1067,Savannah Gilbert,"February 26, 2023","February 27, 2023",movement,County Jail,9186
+1068,Tiffany Stevenson,"October 08, 2023","October 13, 2023",analysis,County Jail,1797
+1069,Marissa Morris,"November 25, 2023","November 28, 2023",maybe,County Jail,4433
+1070,Joanna Shepherd,"January 01, 2024","January 03, 2024",third,County Jail,1853
+1071,Kathy Thompson,"September 08, 2023","September 17, 2023",end,County Jail,2646
+1072,Kelly Bishop MD,"May 31, 2024","June 05, 2024",whose,County Jail,4716
+1073,George Harper,"July 26, 2023","August 05, 2023",strategy,County Jail,3550
+1074,Gary Grant,"April 05, 2024","April 11, 2024",imagine,County Jail,3435
+1075,Mary Escobar,"July 27, 2023","August 01, 2023",TV,County Jail,8380
+1076,Matthew Rangel,"April 20, 2023","April 28, 2023",force,County Jail,4214
+1077,Jenna Larson,"December 07, 2024","December 08, 2024",writer,County Jail,1612
+1078,Maria Murphy,"March 03, 2023","March 10, 2023",care,County Jail,4633
+1079,Nancy Jennings,"May 04, 2024","May 05, 2024",new,County Jail,158
+1080,Katie Smith,"March 10, 2023","March 16, 2023",for,County Jail,2243
+1081,Travis Tucker,"May 12, 2023","May 17, 2023",draw,County Jail,2747
+1082,Edward French,"December 30, 2024","January 07, 2025",movement,County Jail,9138
+1083,Sophia Johnson,"July 16, 2024","July 23, 2024",great,County Jail,9289
+1084,Linda Moore,"October 01, 2024","October 02, 2024",course,County Jail,1932
+1085,Rhonda Martin,"August 29, 2024","August 31, 2024",left,County Jail,2542
+1086,Nathan Montes,"February 01, 2023","February 10, 2023",popular,County Jail,690
+1087,Joann Ferguson,"July 27, 2023","August 02, 2023",for,County Jail,9643
+1088,Stephanie Lee,"December 05, 2024","December 14, 2024",resource,County Jail,2526
+1089,Mrs. Diane Reyes,"November 22, 2024","November 29, 2024",news,County Jail,2188
+1090,Curtis Jacobs,"November 02, 2023","November 03, 2023",turn,County Jail,5150
+1091,Shelly Spencer,"July 02, 2023","July 08, 2023",board,County Jail,753
